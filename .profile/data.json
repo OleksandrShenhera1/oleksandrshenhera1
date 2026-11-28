@@ -1,0 +1,238 @@
+{
+ "key": "31154208",
+ "stars": 0,
+ "contributions": 33,
+ "repos": 9,
+ "followers": 4,
+ "languages": [
+  [
+   "Python",
+   101631
+  ],
+  [
+   "JavaScript",
+   70377
+  ],
+  [
+   "C#",
+   11371
+  ],
+  [
+   "Java",
+   4864
+  ],
+  [
+   "TypeScript",
+   950
+  ],
+  [
+   "HTML",
+   362
+  ],
+  [
+   "CSS",
+   255
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 0,
+    "day": 8,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 9,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 10,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 11,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 12,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 13,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 14,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 15,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 16,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 17,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 18,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 19,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 20,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 21,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 22,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 23,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 24,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 25,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 26,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 27,
+    "today": false
+   },
+   {
+    "c": 6,
+    "day": 28,
+    "today": true
+   }
+  ]
+ ],
+ "streak": {
+  "current": 1,
+  "longest": 2
+ },
+ "pins": [],
+ "all": [
+  {
+   "name": "moodle-helper",
+   "url": "https://github.com/OleksandrShenhera1/moodle-helper",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "react-front",
+   "url": "https://github.com/OleksandrShenhera1/react-front",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "matstat",
+   "url": "https://github.com/OleksandrShenhera1/matstat",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "C#",
+   "topics": []
+  },
+  {
+   "name": "cryptology",
+   "url": "https://github.com/OleksandrShenhera1/cryptology",
+   "text": "LNU Cryptology homework",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "RestAPI",
+   "url": "https://github.com/OleksandrShenhera1/RestAPI",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "University-Homework-Python",
+   "url": "https://github.com/OleksandrShenhera1/University-Homework-Python",
+   "text": "All my projects (LNU homework)",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "youtube-dl-GUI",
+   "url": "https://github.com/OleksandrShenhera1/youtube-dl-GUI",
+   "text": "PyQt6 GUI for downloading videos from YouTube",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "alpha-coders-parser",
+   "url": "https://github.com/OleksandrShenhera1/alpha-coders-parser",
+   "text": "Image scraper for [https://wall.alphacoders.com] (Beta)",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "oleksandrshenhera1",
+   "url": "https://github.com/OleksandrShenhera1/oleksandrshenhera1",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  }
+ ]
+}
