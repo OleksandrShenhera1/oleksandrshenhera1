@@ -18,9 +18,9 @@
     "streak"
   ],
   "hidden": [
+    "stats",
     "streak",
-    "socials",
-    "stats"
+    "socials"
   ],
   "hero": {
     "greeting": "Hi, I'm",
@@ -57,7 +57,7 @@
     ]
   },
   "stack": {
-    "title": "Tech stack",
+    "title": "Software Stack",
     "groups": [
       {
         "title": "Apps",
@@ -102,10 +102,19 @@
   "projects": {
     "source": "manual",
     "repos": [
-      "moodle-helper"
+      "moodle-helper",
+      "sanctuary-diablo2-linux-launcher"
     ],
-    "overrides": {},
-    "empty": "LNU Moodle Helper — Manage exams, achieve better grades.",
+    "overrides": {
+      "sanctuary-diablo2-linux-launcher": {
+        "icon": "local_fire_department"
+      },
+      "moodle-helper": {
+        "text": "LNU Moodle Helper — Manage exams, achieve better grades.",
+        "icon": "school"
+      }
+    },
+    "empty": "No description yet.",
     "fork": "Fork"
   },
   "stats": {
@@ -158,7 +167,6 @@
         "url": "",
         "style": "tonal"
       }
-    ],
-    "card": false
+    ]
   }
 }

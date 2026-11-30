@@ -4,9 +4,9 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg"><img src="assets/about-light.svg" width="100%" alt="Use. Share. Improve."></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Software Stack"></picture>
 
-<a href="https://github.com/OleksandrShenhera1/moodle-helper"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-moodle-helper-dark.svg"><img src="assets/project-moodle-helper-light.svg" width="49%" alt="moodle-helper"></picture></a>
+<a href="https://github.com/OleksandrShenhera1/moodle-helper"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-moodle-helper-dark.svg"><img src="assets/project-moodle-helper-light.svg" width="49%" alt="moodle-helper"></picture></a>&nbsp;<a href="https://github.com/OleksandrShenhera1/sanctuary-diablo2-linux-launcher"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-sanctuary-diablo2-linux-launcher-dark.svg"><img src="assets/project-sanctuary-diablo2-linux-launcher-light.svg" width="49%" alt="sanctuary-diablo2-linux-launcher"></picture></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/wave-dark.svg"><img src="assets/wave-light.svg" width="100%" alt=""></picture>
 
