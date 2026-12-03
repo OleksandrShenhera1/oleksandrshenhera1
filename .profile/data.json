@@ -1,9 +1,9 @@
 {
- "key": "aed02e53",
- "stars": 3,
+ "key": "fd926e53",
+ "stars": 4,
  "contributions": 22,
  "repos": 5,
- "followers": 4,
+ "followers": 5,
  "languages": [
   [
    "ReScript",
@@ -116,9 +116,13 @@
    {
     "c": 1,
     "day": 2,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 3,
     "today": true
    },
-   null,
    null,
    null
   ]
@@ -134,7 +138,7 @@
    "url": "https://github.com/OleksandrShenhera1/moodle-helper",
    "text": "",
    "fork": false,
-   "stars": 3,
+   "stars": 4,
    "language": "Python",
    "topics": []
   },
